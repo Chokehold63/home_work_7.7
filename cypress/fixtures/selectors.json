@@ -1,0 +1,22 @@
+{
+  "login": {
+    "email": "input[type=\"email\"]",
+    "password": "input[type=\"password\"]",
+    "submit": ".login__button",
+    "successTitle": ".conf-step__title",
+    "formTitle": ".login__title"
+  },
+
+  "booking": {
+    "adminHallTitle": ".conf-step__seances-title",
+    "movieCard": "section.movie",
+    "clientHallTitle": ".movie-seances__hall-title",
+    "clientHall": ".movie-seances__hall",
+    "showtimeLink": "a",
+    "seatMapHallTitle": ".buying__info-hall",
+    "standardSeats": ".buying-scheme__row .buying-scheme__chair_standart",
+    "takenSeat": ".buying-scheme__chair_taken",
+    "selectedSeats": ".buying-scheme__row .buying-scheme__chair_selected",
+    "reserveButton": ".acceptin-button"
+  }
+}
