@@ -2,7 +2,7 @@ import selectors from '../fixtures/selectors.json';
 
 it('booking', () => {
     cy.visit('/');
-    cy.login_valid();
+    cy.login('valid');
     cy.contains(selectors.booking.adminHallTitle, /Зал 10/i)
         .should('be.visible')
         .invoke('text')
